@@ -1,6 +1,8 @@
 # Lab 2 — Object-Oriented Design
 
 _Also available as a printable handout: `Lab-02-OOP-Handout.pdf`._
+_Starter file: `smart_device.py` contains the class/exception skeleton with
+TODOs. The bonus extension tasks are in `Extension.md`._
 
 ## Lab Scenario: The IoT Component
 
