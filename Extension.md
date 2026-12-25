@@ -61,7 +61,7 @@ Update your `if __name__ == "__main__":` block to prove your architecture works:
 3. Verify that `SmartThermostat` correctly reports its temperature when
    `send_status()` is called.
 
-## Submission (2027)
+## Submission
 
 1. Run your file in PyCharm or the terminal and confirm the output matches the
    expected behavior.

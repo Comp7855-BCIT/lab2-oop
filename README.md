@@ -109,15 +109,11 @@ Inside this block, write code that performs the following steps:
 
 ---
 
-## How to Submit Your Lab (2027 GitHub template workflow)
+## How to Submit Your Lab
 
-> The original 2026 handout linked to GitHub Classroom. Classroom was retired
-> on August 28, 2026. Use the workflow below for 2027.
-
-1. **Create your repository from the course template.** In Week 1 you will be
-   given the course's GitHub organization/account. Create a **private**
-   repository named `7855-202710-lab02-<yourgithubusername>` (or use the Lab 2
-   starter if one is provided).
+1. On GitHub, open the Lab 2 starter repository and click **Use this template
+   → Create a new repository**. Choose **Private** and name it
+   `7855-202710-lab02-<yourgithubusername>`.
 2. **Add collaborators:** add the instructor/TA GitHub account.
 3. **Clone the repository** to your machine and open it in PyCharm or VS Code:
 
@@ -126,8 +122,8 @@ Inside this block, write code that performs the following steps:
    cd 7855-202710-lab02-<yourgithubusername>
    ```
 
-4. **Create your work:** add `smart_device.py` with your class, exception, and
-   driver code as specified above.
+4. **Create your work:** complete `smart_device.py` with your class, exception,
+   and driver code as specified above.
 5. **Test locally:** run the file (or `python smart_device.py`) and confirm your
    driver code and exception behave as expected.
 6. **Commit and push:**
