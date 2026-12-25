@@ -136,6 +136,5 @@ Inside this block, write code that performs the following steps:
 
 7. **Submit in Learning Hub:** paste your repository URL and the commit SHA
    (the short hash shown in `git log --oneline -1`) into the Lab 2 dropbox. Make
-   sure the instructor can see the repository.
-
-_If your default branch is `master`, use `git push origin master`._
+   sure the instructor can see the repository and that your work is pushed to
+   `main`.
